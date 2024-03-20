@@ -2,44 +2,92 @@ En este apartado se presentan un resumen de los intervalos propuestos por los es
 En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de medición con SourceMeter y este otro [vídeo](https://youtu.be/8Sxzlf5Z5ng) te enseña a calcular los valores umbrales de medidas utilizando el cuartil primero y tercero.
 
 ### Métricas de paquetes
-| Nombre apellidos |    NA    |   NCL    |   NM    |   TLLOC   |
-|------------------|----------|----------|---------|-----------|
-|                  |          |          |         |           |
-|                  |          |          |         |           |
-|                  |          |          |         |           |
-|                  |          |          |         |           |
+|usuario UBU     |    NA   |   NCL   |  NM     |  TLLOC  |
+|----------------|---------|---------|---------|---------|
+|    Umbrales    | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] |
+|user01-G1       |         |        |         |          |
+|user02-G1       |         |        |         |          |
+|user01-G2       |         |        |         |          |
+|user02-G2       |         |        |         |          |
+|                |         |        |         |          |
+|                |         |        |         |          |
+|                |         |        |         |          |
+|                |         |        |         |          |
+|                |         |        |         |          |
+|                |         |        |         |          |
+|                |         |        |         |          |
+|                |         |        |         |          |
+|                |         |        |         |          |
+|                |         |        |         |          |
+|                |         |        |         |          |
+|                |         |        |         |          |
+|                |         |        |         |          |
+|                |         |        |         |          |
+|                |         |        |         |          |
+|                |         |        |         |          |
 
 ### Métricas de clases
 **Chidamber y Kemerer**
 
-| Nombre apellidos |   WMC   |   RFC   |   CBO   |   LCOM5 |   DIT   |    NOC  |  TLLOC   |
-|------------------|---------|---------|---------|---------|---------|---------|----------|
-|                  |         |         |         |         |         |         |          |
-|                  |         |         |         |         |         |         |          |
-|                  |         |         |         |         |         |         |          |
-|                  |         |         |         |         |         |         |          |
+|usuario UBU     |   WMC   |   RFC   |   CBO   |   LCOM5 |   DIT   |    NOC  |  TLLOC  |
+|----------------|---------|---------|---------|---------|---------|---------|---------|
+|    Umbrales    | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] |
+|user01-G1       |         |        |         |          |         |         |         |
+|user02-G1       |         |        |         |          |         |         |         |
+|user03-G1       |         |        |         |          |         |         |         |
+|user04-G1       |         |        |         |          |         |         |         |
+|user01-G2       |         |        |         |          |         |         |         |
+|user02-G2       |         |        |         |          |         |         |         |
+|                |         |        |         |          |         |         |         |
+|                |         |        |         |          |         |         |         |
+|                |         |        |         |          |         |         |         |
+|                |         |        |         |          |         |         |         |
+|                |         |        |         |          |         |         |         |
+|                |         |        |         |          |         |         |         |
+|                |         |        |         |          |         |         |         |
+|                |         |        |         |          |         |         |         |
+|                |         |        |         |          |         |         |         |
+|                |         |        |         |          |         |         |         |
+|                |         |        |         |          |         |         |         |
 
         
 
 **Lorenz y Kidd** Tamaño por clases
 
-| Nombre apellidos |    NA     |    NM     |    NOS    |    TLLOC   |
-|------------------|-----------|-----------|-----------|------------|
-|                  |           |           |           |            |
-|                  |           |           |           |            |
-|                  |           |           |           |            |
-|                  |           |           |           |            |
-
+|usuario UBU     |    NA   |    NM   |    NOS  |  TLLOC  |
+|----------------|---------|---------|---------|---------|
+|    Umbrales    | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] | 
+|user01G1        |         |         |         |         |
+|                |         |         |         |         |
+|                |         |         |         |         |
+|                |         |         |         |         |
+|                |         |         |         |         |
+|                |         |         |         |         |
+|                |         |         |         |         |
+|                |         |         |         |         |
+|                |         |         |         |         |
 
 
 ### Métricas de métodos
 
-| Nombre apellidos |   McCC   | TLLOC    |
-|------------------|----------|----------|
-|                  |          |          |
-|                  |          |          |
-|                  |          |          |
-|                  |          |          |
+
+|usuario UBU     |  McCC   | TLLOC   |
+|----------------|---------|---------|
+|    Umbrales    | [Q1,Q3] | [Q1,Q3] |
+|                |         |         |    
+|                |         |         | 
+|                |         |         |    
+|                |         |         | 
+|                |         |         |    
+|                |         |         | 
+|                |         |         |    
+|                |         |         | 
+|                |         |         |    
+|                |         |         | 
+|                |         |         |    
+|                |         |         | 
+|                |         |         |    
+|                |         |         | 
 
 
 

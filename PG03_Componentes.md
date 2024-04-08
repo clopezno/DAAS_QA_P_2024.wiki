@@ -33,7 +33,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Alumno4/Grupo4   | Componente 41                                        |              |
+| Sergio Martín Reizábal   |       Weka es una biblioteca de software y un conjunto de herramientas de código abierto para el aprendizaje automático y la minería de datos. Proporciona una amplia gama de algoritmos de aprendizaje automático, técnicas de preprocesamiento de datos y herramientas de evaluación de modelos, facilitando el desarrollo y la implementación de soluciones en el campo del análisis de datos y la inteligencia artificial.                                  |       340282       |
 | Alumno4/Grupo4   | Componente 42                                        |              |
 | Alumno4/Grupo4   | Componente 43                                        |              |
 | Alumno4/Grupo4   | Componente 44                                        |              |

@@ -17,7 +17,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |                |         |        |         |          |
 |                |         |        |         |          |
 |                |         |        |         |          |
-|                |         |        |         |          |
+| Sergio Martín Reizábal               |    [0,0]     |   [4,28]     |    [33,317]     |    [863,6966]    |
 |                |         |        |         |          |
 |                |         |        |         |          |
 |                |         |        |         |          |

@@ -44,7 +44,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |                |         |        |         |          |         |         |         |
 |                |         |        |         |          |         |         |         |
 |                |         |        |         |          |         |         |         |
-|                |         |        |         |          |         |         |         |
+| Sergio Martín Reizábal               |    [2, 20]     |    [2,19]    |    [1,6]     |    [1,2]      |    [0,1]     |    [0,0]     |   [11,106]      |
 |                |         |        |         |          |         |         |         |
 |                |         |        |         |          |         |         |         |
 |                |         |        |         |          |         |         |         |
@@ -58,6 +58,18 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |----------------|---------|---------|---------|---------|
 |    Umbrales    | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] | 
 |user01G1        |         |         |         |         |
+|                |         |         |         |         |
+|                |         |         |         |         |
+|                |         |         |         |         |
+|                |         |         |         |         |
+|                |         |         |         |         |
+|                |         |         |         |         |
+|                |         |         |         |         |
+|                |         |         |         |         |
+|                |         |         |         |         |
+|                |         |         |         |         |
+|                |         |         |         |         |
+| Sergio Martín Reizábal               |    [0,0]    |    [1,23]     |    [3,51]     |    [11,106]     |
 |                |         |         |         |         |
 |                |         |         |         |         |
 |                |         |         |         |         |

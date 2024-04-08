@@ -98,7 +98,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |                |         |         | 
 |                |         |         |    
 |                |         |         | 
-|                |         |         |    
+| Sergio Martín Reizábal               |   [1,2]   |    [3,10]   |    
 |                |         |         | 
 
 

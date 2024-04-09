@@ -18,7 +18,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |                |         |        |         |          |
 |                |         |        |         |          |
 | Sergio Martín Reizábal               |    [0,0]     |   [4,28]     |    [33,317]     |    [863,6966]    |
-|                |         |        |         |          |
+|        Jesús García Ballesteros        |    [0,0]     |   [1,7.5]     |     [4.5,29.5]    |  [112.5,1023.5]        |
 |                |         |        |         |          |
 |                |         |        |         |          |
 |                |         |        |         |          |
@@ -45,7 +45,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |                |         |        |         |          |         |         |         |
 |                |         |        |         |          |         |         |         |
 | Sergio Martín Reizábal               |    [2, 20]     |    [2,19]    |    [1,6]     |    [1,2]      |    [0,1]     |    [0,0]     |   [11,106]      |
-|                |         |        |         |          |         |         |         |
+|      Jesús García Ballesteros          |   [2, 11]      |     [2, 5]   |    [0,2]     |     [1,2]     |    [1,2]     |     [0,0]    |     [15,62.5]    |
 |                |         |        |         |          |         |         |         |
 |                |         |        |         |          |         |         |         |
 |                |         |        |         |          |         |         |         |
@@ -70,7 +70,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |                |         |         |         |         |
 |                |         |         |         |         |
 | Sergio Martín Reizábal               |    [0,0]    |    [1,23]     |    [3,51]     |    [11,106]     |
-|                |         |         |         |         |
+|       Jesús García Ballesteros         |     [0,0]    |    [2,4]     |    [4,31.5]     |   [15,62.5]      |
 |                |         |         |         |         |
 |                |         |         |         |         |
 |                |         |         |         |         |
@@ -99,7 +99,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |                |         |         |    
 |                |         |         | 
 | Sergio Martín Reizábal               |   [1,2]   |    [3,10]   |    
-|                |         |         | 
+|       Jesús García Ballesteros         |    [1,2]     |   [3,11]      | 
 
 
 

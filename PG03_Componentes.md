@@ -4,7 +4,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Alumno1/Grupo1   | Componente 11                                        |              |
+| Lorena Bueno Porras/GrupoA   | El juego Minesweeper (Buscaminas) es una adaptación en Java del conocido juego de Windows del mismo nombre. Esta versión incluye una interfaz gráfica especialmente diseñada para mejorar la experiencia del usuario. El objetivo principal del juego es descubrir todas las casillas sin minas, y cada casilla puede estar vacía o contener una mina. Sin embargo, el juego tiene una serie de requisitos, hay que desactivar las opciones de "mostrar animaciones" y "permitir signos de interrogación". Además, tiene dependencias con  la biblioteca Java Native Access.                                 |         888     |
 | Alumno1/Grupo1   | Componente 12                                        |              |
 | Alumno1/Grupo1   | Componente 13                                        |              |
 | Alumno1/Grupo1   | Componente 14                                        |              |

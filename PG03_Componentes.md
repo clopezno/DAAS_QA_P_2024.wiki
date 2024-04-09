@@ -34,7 +34,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
 | Sergio Martín Reizábal   |       Weka es una biblioteca de software y un conjunto de herramientas de código abierto para el aprendizaje automático y la minería de datos. Proporciona una amplia gama de algoritmos de aprendizaje automático, técnicas de preprocesamiento de datos y herramientas de evaluación de modelos, facilitando el desarrollo y la implementación de soluciones en el campo del análisis de datos y la inteligencia artificial.                                  |       340282       |
-| Alumno4/Grupo4   | Componente 42                                        |              |
+| Jesús García Ballesteros   | Elki es un software para la investigación de algoritmos, con enfasis en metodos no supervisados en analisis de conglomerados y detección de valores atípicos, para lograr un alto rendimiento y escalabilidad.                                        |        12985      |
 | Alumno4/Grupo4   | Componente 43                                        |              |
 | Alumno4/Grupo4   | Componente 44                                        |              |
 |------------------|------------------------------------------------------|--------------|

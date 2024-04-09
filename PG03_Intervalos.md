@@ -5,7 +5,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |usuario UBU     |    NA   |   NCL   |  NM     |  TLLOC  |
 |----------------|---------|---------|---------|---------|
 |    Umbrales    | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] |
-|user01-G1       |         |        |         |          |
+|Lorena Bueno Porras-GA | [0,0] | [4,12] | [24,72] | [888,888] |
 |user02-G1       |         |        |         |          |
 |user01-G2       |         |        |         |          |
 |user02-G2       |         |        |         |          |
@@ -32,7 +32,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |usuario UBU     |   WMC   |   RFC   |   CBO   |   LCOM5 |   DIT   |    NOC  |  TLLOC  |
 |----------------|---------|---------|---------|---------|---------|---------|---------|
 |    Umbrales    | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] |
-|user01-G1       |         |        |         |          |         |         |         |
+|Lorena Bueno Porras-GA | [6.75,18.25] | [3.75,14.25] | [1,4.25] | [1,1] | [0,0] | [0,0] | [34.5,68.75] |
 |user02-G1       |         |        |         |          |         |         |         |
 |user03-G1       |         |        |         |          |         |         |         |
 |user04-G1       |         |        |         |          |         |         |         |
@@ -57,7 +57,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |usuario UBU     |    NA   |    NM   |    NOS  |  TLLOC  |
 |----------------|---------|---------|---------|---------|
 |    Umbrales    | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] | 
-|user01G1        |         |         |         |         |
+|Lorena Bueno Porras-GA| [0,0] | [3,9] | [16.25,37.25] | [34.5,68.75] | 
 |                |         |         |         |         |
 |                |         |         |         |         |
 |                |         |         |         |         |
@@ -86,7 +86,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |usuario UBU     |  McCC   | TLLOC   |
 |----------------|---------|---------|
 |    Umbrales    | [Q1,Q3] | [Q1,Q3] |
-|                |         |         |    
+|Lorena Bueno Porras-GA| [1,3] | [5,9] | 
 |                |         |         | 
 |                |         |         |    
 |                |         |         | 

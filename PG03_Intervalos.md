@@ -58,7 +58,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |----------------|---------|---------|---------|---------|
 |    Umbrales    | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] | 
 |Lorena Bueno Porras-GA| [0,0] | [3,9] | [16.25,37.25] | [34.5,68.75] | 
-||Jorge Vara Rodriguez-GA| [0,0] | [1.25,5.5] | [2.25,40.75] | [8.25,66.5] |
+|Jorge Vara Rodriguez-GA| [0,0] | [1.25,5.5] | [2.25,40.75] | [8.25,66.5] | 
 |                |         |         |         |         |
 |                |         |         |         |         |
 |                |         |         |         |         |

@@ -87,7 +87,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |----------------|---------|---------|
 |    Umbrales    | [Q1,Q3] | [Q1,Q3] |
 |Lorena Bueno Porras-GA| [1,3] | [5,9] | 
-||Jorge Vara Rodriguez-GA| [1,3] | [3,10]| 
+|Jorge Vara Rodriguez-GA| [1,3] | [3,10]| 
 |                |         |         |    
 |                |         |         | 
 |                |         |         |    

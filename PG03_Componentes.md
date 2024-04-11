@@ -13,7 +13,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| Alumno2/Grupo2   | Componente 21                                        |              |
+| David Perez Moreno/Grupo2   | Spring Boot es una herramienta del ecosistema Spring que simplifica el proceso de desarrollo y despliegue de aplicaciones basadas en Spring. Permite a los desarrolladores crear aplicaciones independientes, listas para producir, con mínima configuración. Spring Boot se encarga de la configuración automática de Spring y de terceros, facilitando la creación de microservicios, aplicaciones web, o cualquier otra aplicación Spring con facilidad.                                        |        8325      |
 | Alumno2/Grupo2   | Componente 22                                        |              |
 | Alumno2/Grupo2   | Componente 23                                        |              |
 | Alumno2/Grupo2   | Componente 24                                        |              |

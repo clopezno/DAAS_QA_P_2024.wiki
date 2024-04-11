@@ -11,7 +11,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |user04-G1       |         |        |         |          |
 |David Perez Moreno-GB                | [0,0]        | [0,0]       | [3,8.5]        | [8325,8325]         |
 |Marcos Ubierna Fernández-GB                | [0,0]        | [0,0]       | [2,16]        | [57851,57851]         |
-|                |         |        |         |          |
+|  Miguel Alonso Alonso-GB              |    [0,0]     |  [0,0]      |  [3,13]       |   [6326,6326]       |
 |                |         |        |         |          |
 |                |         |        |         |          |
 |                |         |        |         |          |
@@ -38,7 +38,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |user04-G1       |         |        |         |          |         |         |         |
 |David Perez Moreno-GB       | [3,11]        | [3,9.5]       | [0,2]        | [1,2]         | [0,0]        | [0,0]        | [27,81]        |
 |Marcos Ubierna Fernández-GB       |  [3,21]       | [2,18]       | [1,5]        | [1,4]         | [0,1]        | [0,0]        | [17,131.5]        |
-|                |         |        |         |          |         |         |         |
+| Miguel Alonso Alonso-GB               |  [2,10]       | [2,10]       |   [1,2]      |  [0,1]        |  [0,2]       |   [0,0]      |  [13,79.25]       |
 |                |         |        |         |          |         |         |         |
 |                |         |        |         |          |         |         |         |
 |                |         |        |         |          |         |         |         |
@@ -63,7 +63,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |user04-G1                |         |         |         |         |
 |David Perez Moreno-GB                | [0,0]        | [3,8.5]        | [6,21.5]        | [27,81]        |
 |Marcos Ubierna Fernández-GB                | [0,0]        | [2,16]        | [4,38]        | [17,131.5]        |
-|                |         |         |         |         |
+|Miguel Alonso Alonso-GB                |    [0,0]     |  [3,13]       |  [2.75,14]       |   [13,79.25]      |
 |                |         |         |         |         |
 |                |         |         |         |         |
 |                |         |         |         |         |
@@ -92,7 +92,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |user04-G1                |         |         | 
 |David Perez Moreno-GB                | [0,0]        | [19.5,66]        |    
 |Marcos Ubierna Fernández-GB                | [0,0]        | [14,96.5        | 
-|                |         |         |    
+|  Miguel Alonso Alonso-GB              |   [0,0]      |  [10,54]      |    
 |                |         |         | 
 |                |         |         |    
 |                |         |         | 

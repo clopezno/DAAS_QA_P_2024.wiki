@@ -15,8 +15,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |David Merinero Porres-GB              | [0,0]        | [0,0]       | [3,15]        | [13959,13959]         |
 |Rodrigo Grande Muñoz                 |   [0,0]      |  [0,5]      | [7.5,34.75]        |    [167.75,4023.75]    |
 |Cristian Fernández Martínez                |    [0,0]      |  [5,5]        |   [28,28]      |  [290,290] |
-|                |         |        |         |          |
-|                |         |        |         |          |
+|   Carlos Saiz Hernández  | [0,0] |  [0,29'75]	 |  [0,28'25] |     [863'75,2866]   |
 | Sergio Martín Reizábal               |    [0,0]     |   [4,28]     |    [33,317]     |    [863,6966]    |
 |        Jesús García Ballesteros        |    [0,0]     |   [1,7.5]     |     [4.5,29.5]    |  [112.5,1023.5]        |
 |  Javier Pampliega Garcia              | [0,0]        | [0,0]       |  [9.5,84,5]       | [176.5,1574.5]         |
@@ -42,8 +41,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |David Merinero Porres-GB                |  [2,14]       | [3,12]       | [1,5]        | [1,2]         | [0,2]        | [0,0]        | [16,99]        |
 |Rodrigo Grande Muñoz                  | [3,9]	        | [4,10]	       | [3,5]	        |  [1,1]	        | [0,2]	        |  [0,0]	       |[13.5,58]	         |
 | Cristian Fernández Martínez                 | [1,16]        |   [5,10]      |  [0,1]       |  [1,1]       |   [0,0]      |  [0,0]       |  [21,71]        |         |         |
-|                |         |        |         |          |         |         |         |
-|                |         |        |         |          |         |         |         |
+|  Carlos Saiz Hernández    |      [3,9]	   |    [4,10]	    |  [3,5]	       |   [1,1]	       |   [0,2]	      |   [0,0]	      |   [13.5,58]	      |
 | Sergio Martín Reizábal               |    [2, 20]     |    [2,19]    |    [1,6]     |    [1,2]      |    [0,1]     |    [0,0]     |   [11,106]      |
 |      Jesús García Ballesteros          |   [2, 11]      |     [2, 5]   |    [0,2]     |     [1,2]     |    [1,2]     |     [0,0]    |     [15,62.5]    |
 | Javier Pampliega Garcia              | [2,21]        | [2,18]       | [1,8]        | [1,2]         | [0,4]        | [0,0]        | [12,103]        |
@@ -67,8 +65,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |David Merinero Porres-GB                | [0,0]        | [3,15]        | [3,27]        | [16,99]        |
 |Rodrigo Grande Muñoz                |[0,0]         |[4,9]         | [3,13]	        |   [26,136.5]	      |
 |  Cristian Fernández Martínez                 | [0,0]          |  [1,10]         |   [8,31]        |  [21,71]        |
-|                |         |         |         |         |
-|                |         |         |         |         |
+|  Carlos Saiz Hernández  |    [0,0]	     |   [4,9]	      |   [3,13]	      |   [26,136.5]	      |
 | Sergio Martín Reizábal               |    [0,0]    |    [1,23]     |    [3,51]     |    [11,106]     |
 |       Jesús García Ballesteros         |     [0,0]    |    [2,4]     |    [4,31.5]     |   [15,62.5]      |
 | Javier Pampliega Garcia               | [0,0]        | [1,28]        | [3,52]        | [12,103]        |
@@ -96,13 +93,8 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |David Merinero Porres-GB                | [0,0]        | [14,68]        |
 |Rodrigo Grande Muñoz                 | [1,1]	       | [3,4]	        |    
 |   Cristian Fernández Martínez              |    [1,2]      |   [1,2]       | 
-|                |         |         |    
+|  Carlos Saiz Hernández              |     [1,1]	    |  [3,4] |    
 | Sergio Martín Reizábal               |   [1,2]   |    [3,10]   |    
 |       Jesús García Ballesteros         |    [1,2]     |   [3,11]      | 
 | Javier Pampliega Garcia               | [1,2]        | [3,10]         |
 |       Celia Martínez Ortega         |    [1,2]     |    [4,8]     |
-
-
-
-
-

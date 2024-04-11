@@ -20,7 +20,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Sergio Martín Reizábal               |    [0,0]     |   [4,28]     |    [33,317]     |    [863,6966]    |
 |        Jesús García Ballesteros        |    [0,0]     |   [1,7.5]     |     [4.5,29.5]    |  [112.5,1023.5]        |
 |  Javier Pampliega Garcia              | [0,0]        | [0,0]       |  [9.5,84,5]       | [176.5,1574.5]         |
-|                |         |        |         |          |
+| Celia Martínez Ortega |    [0,0]     |    [4,13.5]    |    [29.5,157.5]     |     [309.5,2188]     |
 |                |         |        |         |          |
 |                |         |        |         |          |
 |                |         |        |         |          |

@@ -47,7 +47,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Sergio Martín Reizábal               |    [2, 20]     |    [2,19]    |    [1,6]     |    [1,2]      |    [0,1]     |    [0,0]     |   [11,106]      |
 |      Jesús García Ballesteros          |   [2, 11]      |     [2, 5]   |    [0,2]     |     [1,2]     |    [1,2]     |     [0,0]    |     [15,62.5]    |
 | Javier Pampliega Garcia              | [2,21]        | [2,18]       | [1,8]        | [1,2]         | [0,4]        | [0,0]        | [12,103]        |
-|                |         |        |         |          |         |         |         |
+| Celia Martínez Ortega |    [5,33]     |    [5,29]    | [2,8] | [1,3] | [0,2] | [0,0] | [29,153] |
 |                |         |        |         |          |         |         |         |
 
         
@@ -72,7 +72,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Sergio Martín Reizábal               |    [0,0]    |    [1,23]     |    [3,51]     |    [11,106]     |
 |       Jesús García Ballesteros         |     [0,0]    |    [2,4]     |    [4,31.5]     |   [15,62.5]      |
 | Javier Pampliega Garcia               | [0,0]        | [1,28]        | [3,52]        | [12,103]        |
-|                |         |         |         |         |
+| Celia Martínez Ortega |    [0,0]     |     [4,25]    |    [8,72]     |     [29,153]    |
 |                |         |         |         |         |
 |                |         |         |         |         |
 |                |         |         |         |         |
@@ -97,10 +97,10 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |                |         |         |    
 |                |         |         | 
 |                |         |         |    
-|                |         |         | 
 | Sergio Martín Reizábal               |   [1,2]   |    [3,10]   |    
 |       Jesús García Ballesteros         |    [1,2]     |   [3,11]      | 
 | Javier Pampliega Garcia               | [1,2]        | [3,10]         |
+|       Celia Martínez Ortega         |    [1,2]     |    [4,8]     |
 
 
 

@@ -64,7 +64,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |David Perez Moreno-GB                | [0,0]        | [3,8.5]        | [6,21.5]        | [27,81]        |
 |Marcos Ubierna Fernández-GB                | [0,0]        | [2,16]        | [4,38]        | [17,131.5]        |
 |Miguel Alonso Alonso-GB                |    [0,0]     |  [3,13]       |  [2.75,14]       |   [13,79.25]      |
-|David Merinero Porres                | [0,0]        | [3,15]        | [3,27]        | [16,99]        |
+|David Merinero Porres-GB                | [0,0]        | [3,15]        | [3,27]        | [16,99]        |
 |                |         |         |         |         |
 |                |         |         |         |         |
 |                |         |         |         |         |
@@ -93,7 +93,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |David Perez Moreno-GB                | [0,0]        | [19.5,66]        |    
 |Marcos Ubierna Fernández-GB                | [0,0]        | [14,96.5]        | 
 |  Miguel Alonso Alonso-GB              |   [0,0]      |  [10,54]      |    
-|David Merinero Porres                | [0,0]        | [14,68]        |
+|David Merinero Porres-GB                | [0,0]        | [14,68]        |
 |                |         |         |    
 |                |         |         | 
 |                |         |         |    

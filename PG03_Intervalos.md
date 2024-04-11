@@ -13,7 +13,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |Marcos Ubierna Fernández-GB                | [0,0]        | [0,0]       | [2,16]        | [57851,57851]         |
 |  Miguel Alonso Alonso-GB              |    [0,0]     |  [0,0]      |  [3,13]       |   [6326,6326]       |
 |David Merinero Porres-GB              | [0,0]        | [0,0]       | [3,15]        | [13959,13959]         |
-|                |         |        |         |          |
+|Rodrigo Grande Muñoz                 |   [0,0]      |  [0,5]      | [7.5,34.75]        |    [167.75,4023.75]    |
 |                |         |        |         |          |
 |                |         |        |         |          |
 |                |         |        |         |          |
@@ -40,7 +40,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |Marcos Ubierna Fernández-GB       |  [3,21]       | [2,18]       | [1,5]        | [1,4]         | [0,1]        | [0,0]        | [17,131.5]        |
 | Miguel Alonso Alonso-GB               |  [2,10]       | [2,10]       |   [1,2]      |  [0,1]        |  [0,2]       |   [0,0]      |  [13,79.25]       |
 |David Merinero Porres-GB                |  [2,14]       | [3,12]       | [1,5]        | [1,2]         | [0,2]        | [0,0]        | [16,99]        |
-|                |         |        |         |          |         |         |         |
+|Rodrigo Grande Muñoz                  | [3,9]	        | [4,10]	       | [3,5]	        |  [1,1]	        | [0,2]	        |  [0,0]	       |[13.5,58]	         |
 |                |         |        |         |          |         |         |         |
 |                |         |        |         |          |         |         |         |
 |                |         |        |         |          |         |         |         |
@@ -65,7 +65,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |Marcos Ubierna Fernández-GB                | [0,0]        | [2,16]        | [4,38]        | [17,131.5]        |
 |Miguel Alonso Alonso-GB                |    [0,0]     |  [3,13]       |  [2.75,14]       |   [13,79.25]      |
 |David Merinero Porres-GB                | [0,0]        | [3,15]        | [3,27]        | [16,99]        |
-|                |         |         |         |         |
+|Rodrigo Grande Muñoz                |[0,0]         |[4,9]         | [3,13]	        |   [26,136.5]	      |
 |                |         |         |         |         |
 |                |         |         |         |         |
 |                |         |         |         |         |
@@ -94,7 +94,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |Marcos Ubierna Fernández-GB                | [0,0]        | [14,96.5]        | 
 |  Miguel Alonso Alonso-GB              |   [0,0]      |  [10,54]      |    
 |David Merinero Porres-GB                | [0,0]        | [14,68]        |
-|                |         |         |    
+|Rodrigo Grande Muñoz                 | [1,1]	       | [3,4]	        |    
 |                |         |         | 
 |                |         |         |    
 | Sergio Martín Reizábal               |   [1,2]   |    [3,10]   |    

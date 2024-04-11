@@ -36,9 +36,9 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Sergio Martín Reizábal   |       Weka es una biblioteca de software y un conjunto de herramientas de código abierto para el aprendizaje automático y la minería de datos. Proporciona una amplia gama de algoritmos de aprendizaje automático, técnicas de preprocesamiento de datos y herramientas de evaluación de modelos, facilitando el desarrollo y la implementación de soluciones en el campo del análisis de datos y la inteligencia artificial.                                  |       340282       |
 | Jesús García Ballesteros   | [Elki](https://github.com/elki-project/elki/tree/master) es un software para la investigación de algoritmos, con enfasis en metodos no supervisados en analisis de conglomerados y detección de valores atípicos, para lograr un alto rendimiento y escalabilidad.                                        |        12985      |
 | Javier Pampliega Garcia/Grupo4   | [Moa](https://github.com/Waikato/moa)es una herramienta creada en Java para el aprendizaje incremental en línea y la minería de datos en flujos de datos. Resulta una herramienta de gran utilidad cuando se trabaja con grandes cantidades de datos. MOA ofrece una variedad de algoritmos de aprendizaje automático, asi como la posibilidad de crear algoritmos personalizados. Tambien permite la comparación de algoritmos en tiempo real, convirtiendola asi en una herramienta valiosa para el desarrollo de aplicaciones de minería de datos.                                        |   111132           |
-| Alumno4/Grupo4   | Componente 44                                        |              |
+| Celia Martínez Ortega  | [JSAT](https://github.com/EdwardRaff/JSAT)es una biblioteca para Java 8 que ayuda con los problemas de aprendizaje automático la cual cuenta con una gran cantidad de algoritmos los cuales nos serán de gran utilizada a la hora de manipular datos.                          |      85324        |
 |------------------|------------------------------------------------------|--------------|
-|                  | Suma total de TLLOC                                  |              |
+|                  | Suma total de TLLOC                                  |      549723        |
 
 
 

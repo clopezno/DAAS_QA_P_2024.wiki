@@ -7,9 +7,9 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |    Umbrales    | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] |
 |Lorena Bueno Porras-GA | [0,0] | [4,12] | [24,72] | [888,888] |
 |Jorge Vara Rodriguez-GA       |   [0,0]      | [2.5,7.5]       | [12.8,38.25]         | [512,512]         |
-|user01-G2       |         |        |         |          |
-|user02-G2       |         |        |         |          |
-|                |         |        |         |          |
+|user03-G1       |         |        |         |          |
+|user04-G1       |         |        |         |          |
+|David Perez Moreno-G2                | [0,0]        | [0,0]       | [3,8.5]        | [8325,8325]         |
 |                |         |        |         |          |
 |                |         |        |         |          |
 |                |         |        |         |          |
@@ -36,8 +36,8 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |Jorge Vara Rodriguez-GA| [1.25,13]    | [2.25,12.75] | [1,2]    | [1,1] | [0,0] | [0,0] | [8.25,66,5]  |
 |user03-G1       |         |        |         |          |         |         |         |
 |user04-G1       |         |        |         |          |         |         |         |
-|user01-G2       |         |        |         |          |         |         |         |
-|user02-G2       |         |        |         |          |         |         |         |
+|David Perez Moreno-G2       |         |        |         |          |         |         |         |
+|user02-G2       | [3,11]        | [3,9.5]       | [0,2]        | [1,2]         | [0,0]        | [0,0]        | [27,81]        |
 |                |         |        |         |          |         |         |         |
 |                |         |        |         |          |         |         |         |
 |                |         |        |         |          |         |         |         |
@@ -59,9 +59,9 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |    Umbrales    | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] | [Q1,Q3] | 
 |Lorena Bueno Porras-GA| [0,0] | [3,9] | [16.25,37.25] | [34.5,68.75] | 
 |Jorge Vara Rodriguez-GA| [0,0] | [1.25,5.5] | [2.25,40.75] | [8.25,66.5] | 
-|                |         |         |         |         |
-|                |         |         |         |         |
-|                |         |         |         |         |
+|user03-G1                |         |         |         |         |
+|user04-G1                |         |         |         |         |
+|David Perez Moreno-G2                | [0,0]        | [3,8.5]        | [6,21.5]        | [27,81]        |
 |                |         |         |         |         |
 |                |         |         |         |         |
 |                |         |         |         |         |
@@ -88,9 +88,9 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |    Umbrales    | [Q1,Q3] | [Q1,Q3] |
 |Lorena Bueno Porras-GA| [1,3] | [5,9] | 
 |Jorge Vara Rodriguez-GA| [1,3] | [3,10]| 
-|                |         |         |    
-|                |         |         | 
-|                |         |         |    
+|user03-G1                |         |         |    
+|user04-G1                |         |         | 
+|David Perez Moreno                | [0,0]        | [19.5,66]        |    
 |                |         |         | 
 |                |         |         |    
 |                |         |         | 

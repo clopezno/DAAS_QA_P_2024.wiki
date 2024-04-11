@@ -24,7 +24,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
 | Rodrigo Grande Muñoz   | [Telegram API](https://github.com/JavaTelegramBot-API/JavaTelegramBot-API)Esta herramienta para Telegram es  API diseñada específicamente para simplificar el desarrollo de bots para Telegram utilizando Java. Con esta API, los desarrolladores pueden crear bots altamente funcionales y personalizados que pueden interactuar de manera inteligente con los usuarios de Telegram.                                       | 8928             |
-| Alumno3/Grupo3   | Componente 32                                        |              |
+| Carlos Saiz Hernández / Grupo D  | [telegram-bot-api](https://github.com/hellokaton/telegram-bot-api.git).<br>Es una API para la creación de un bot sencillo con unas funcionalidades programadas por el usuario de la Api|       2866       |
 | Alumno3/Grupo3   | Componente 33                                        |              |
 | Alumno3/Grupo3   | Componente 34                                        |              |
 |------------------|------------------------------------------------------|--------------|

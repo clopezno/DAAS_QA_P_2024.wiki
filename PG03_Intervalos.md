@@ -70,7 +70,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |       Jesús García Ballesteros         |     [0,0]    |    [2,4]     |    [4,31.5]     |   [15,62.5]      |
 | Javier Pampliega Garcia               | [0,0]        | [1,28]        | [3,52]        | [12,103]        |
 | Celia Martínez Ortega |    [0,0]     |     [4,25]    |    [8,72]     |     [29,153]    |
-|                |         |         |         |         |
+| David Tomé Arnaiz               |   [0,0]      |    [1.75,10.5]     |   [67.5,430.75]      |     [76,443.75]    |
 |                |         |         |         |         |
 |                |         |         |         |         |
 |                |         |         |         |         |

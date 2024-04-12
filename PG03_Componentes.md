@@ -40,6 +40,16 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 |                  | Suma total de TLLOC                                  |      549723        |
 
 
+| Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
+|------------------|------------------------------------------------------|--------------|
+| David Tomé Arnaiz   |      tres en raya                                 |       1024       |
+| Pablo Echevarria  | su juego             |        ...     |
+| Alberto Lanchares   |           su juego                              |   ...           |
+| ...  | su juego                          |      ...        |
+|------------------|------------------------------------------------------|--------------|
+|                  | Suma total de TLLOC                                  |      ...        |
+
+
 
 
 

@@ -43,10 +43,9 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
 | David Tomé Arnaiz   |      tres en raya                                 |       1024       |
-| Pablo Echevarria  | su juego             |        ...     |
-| Alberto Lanchares   |           su juego                              |   ...           |
-| ...  | su juego                          |      ...        |
-|------------------|------------------------------------------------------|--------------|
+| Pablo Echavarría Íñiguez  | su juego             |        ...     |
+| Alberto Lanchares Díez   |           su juego                              |   ...           |
+| Borja Blanco Porres  | su juego                          |      ...        |
 |                  | Suma total de TLLOC                                  |      ...        |
 
 

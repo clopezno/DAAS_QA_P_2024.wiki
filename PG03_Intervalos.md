@@ -98,3 +98,4 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |       Jesús García Ballesteros         |    [1,2]     |   [3,11]      | 
 | Javier Pampliega Garcia               | [1,2]        | [3,10]         |
 |       Celia Martínez Ortega         |    [1,2]     |    [4,8]     |
+|       David Tomé Arnaiz         |    [2,22]     |    [5,28]     |

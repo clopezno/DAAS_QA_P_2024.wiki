@@ -42,7 +42,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 
 | Nombre apellidos | Descripción del componente/aplicación                | TLLOC totales|
 |------------------|------------------------------------------------------|--------------|
-| David Tomé Arnaiz   |      tres en raya                                 |       1024       |
+| David Tomé Arnaiz   | El juego del [tres en raya](https://github.com/RaulitoRS97/tres_en_raya_consola), El juego se lleva a cabo por consola, el usuario a través de un menú dispone de dos opciones principales, jugar contra un jugador o contra la máquina (La máquina no tiene diferentes niveles de inteligencia, dispone solo de uno, y es el máximo, no se le puede ganar, como mucho empatar, independientemente de que se empiece primero o no).                                 |       1024       |
 | Pablo Echavarría Íñiguez  | su juego             |        ...     |
 | Alberto Lanchares Díez   |           su juego                              |   ...           |
 | Borja Blanco Porres  | su juego                          |      ...        |

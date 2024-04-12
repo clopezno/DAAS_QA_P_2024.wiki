@@ -46,7 +46,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |      Jesús García Ballesteros          |   [2, 11]      |     [2, 5]   |    [0,2]     |     [1,2]     |    [1,2]     |     [0,0]    |     [15,62.5]    |
 | Javier Pampliega Garcia              | [2,21]        | [2,18]       | [1,8]        | [1,2]         | [0,4]        | [0,0]        | [12,103]        |
 | Celia Martínez Ortega |    [5,33]     |    [5,29]    | [2,8] | [1,3] | [0,2] | [0,0] | [29,153] |
-|                |         |        |         |          |         |         |         |
+| David Tomé Arnaiz     |    [23.25, 159.25]     |    [2, 14.5]    |  [0.75,2]   |    [0.75,1]      |    [0,0]     |  [0,0]   |    [76,443.75]     |
 
         
 

@@ -21,6 +21,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |  Javier Pampliega Garcia              | [0,0]        | [0,0]       |  [9.5,84,5]       | [176.5,1574.5]         |
 | Celia Martínez Ortega |    [0,0]     |    [4,13.5]    |    [29.5,157.5]     |     [309.5,2188]     |
 | David Tomé Arnaiz         |    [0,0]     |    [1,3]    |     [6.25,18.75]    |   [1022,1022]       |
+| Borja Blanco Porres      |   [0,0]      | [2.5,7.5]       | [12.75,38.25]         | [512,512]         |
 |                |         |        |         |          |
 |                |         |        |         |          |
 |                |         |        |         |          |
@@ -47,7 +48,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Javier Pampliega Garcia              | [2,21]        | [2,18]       | [1,8]        | [1,2]         | [0,4]        | [0,0]        | [12,103]        |
 | Celia Martínez Ortega |    [5,33]     |    [5,29]    | [2,8] | [1,3] | [0,2] | [0,0] | [29,153] |
 | David Tomé Arnaiz     |    [23.25, 159.25]         |    [2, 14.5]    |  [0.75,2]   |    [0.75,1]      |    [0,0]     |  [0,0]   |    [76,443.75]     |
-
+| Borja Blanco Porres| [1.25,13]    | [2.25,12.75] | [1,2]    | [1,1] | [0,0] | [0,0] | [8.25,66,5]  |
         
 
 **Lorenz y Kidd** Tamaño por clases
@@ -71,7 +72,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Javier Pampliega Garcia               | [0,0]        | [1,28]        | [3,52]        | [12,103]        |
 | Celia Martínez Ortega |    [0,0]     |     [4,25]    |    [8,72]     |     [29,153]    |
 | David Tomé Arnaiz               |   [0,0]      |    [1.75,10.5]     |   [67.5,430.75]      |     [76,443.75]    |
-|                |         |         |         |         |
+| Borja Blanco Porres | [0,0] | [1.25,5.5] | [2.25,40.75] | [8.25,66.5] |
 |                |         |         |         |         |
 |                |         |         |         |         |
 |                |         |         |         |         |
@@ -99,3 +100,4 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Javier Pampliega Garcia               | [1,2]        | [3,10]         |
 |       Celia Martínez Ortega         |    [1,2]     |    [4,8]     |
 |       David Tomé Arnaiz         |    [2,22]     |    [5,28]     |
+| Borja Blanco Porres    | [1,3] | [3,10]|

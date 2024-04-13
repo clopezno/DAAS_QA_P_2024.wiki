@@ -45,7 +45,7 @@ La tabla se tiene que rellenar con los datos concretos de los resultados de cada
 | David Tomé Arnaiz   | El juego del [tres en raya](https://github.com/RaulitoRS97/tres_en_raya_consola), El juego se lleva a cabo por consola, el usuario a través de un menú dispone de dos opciones principales, jugar contra un jugador o contra la máquina (La máquina no tiene diferentes niveles de inteligencia, dispone solo de uno, y es el máximo, no se le puede ganar, como mucho empatar, independientemente de que se empiece primero o no).                                 |       1022       |
 | Pablo Echavarría Íñiguez  | su juego             |        ...     |
 | Alberto Lanchares Díez   |           su juego                              |   ...           |
-| Borja Blanco Porres  | su juego                          |      ...        |
+| Borja Blanco Porres  | El juego del [Sudoku](https://github.com/mattnenterprise/Sudoku), es un desarrollo de este juego tradicional con Java, en la que se implementa un interfaz gráfica simple en la que se puede jugar al juego cumpliendo todas las normas que tiene este juego. También se puede escoger el tamaño de la cuadrícula con la que se desea jugar    |      512        |
 |                  | Suma total de TLLOC                                  |      ...        |
 
 

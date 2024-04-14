@@ -16,6 +16,12 @@ A pesar de algunas medidas anómalas y de la poca complejidad de los proyectos e
 
 ## Conclusiones intervalos de medidas y valores anómalos del grupo 2
 
+El estudio de las métricas en aplicaciones de microservicios en Java demuestra la efectividad de utilizar análisis estadísticos para evaluar y mejorar la calidad del software. Los resultados indican que existe la convergencia en los cuartiles Q y Q3 para varias métricas como la Complejidad Ciclomatica y el numero de métodos. 
+
+Se puede observar que las características de las métricas pueden variar significativamente dependiendo del tipo de software, en nuestro caso al trabajar con aplicaciones dentro del mismo ámbito podemos ver que la convergencia es muy parecida a pesar de que se traten de herramientas diferentes. 
+
+También hemos de destacar que el proceso de desarrollo influye notablemente en el desarrollo del producto final; utilizando métricas como el tiempo medio entre fallas que nos proporciona una perspectiva mas completa y para mejorar nuestra calidad del software.
+
 
 
 ## Conclusiones intervalos de medidas y valores anómalos del grupo 3

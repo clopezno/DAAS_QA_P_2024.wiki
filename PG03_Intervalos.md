@@ -11,8 +11,8 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |Víctor Manuel Martinez García-GA       |   [0,0]      | [0.25,11.75]       |[0.25,93.25]         | [788.75,4331]         |
 |David Perez Moreno-GB                | [0,0]        | [1,6.5]       | [5,34.75]        | [151.75,1072.5]         |
 |Marcos Ubierna Fernández-GB                | [0,0]        | [0,8]       | [11.25,94.75]        | [112.5,1121.5]         |
-|  Miguel Alonso Alonso-GB              |    [0,0]     |  [0,0]      |  [3,13]       |   [6326,6326]       |
-|David Merinero Porres-GB              | [0,0]        | [0,0]       | [3,15]        | [13959,13959]         |
+|  Miguel Alonso Alonso-GB              |    [0,0]     |  [0,4]      |  [0,74.5]       |   [100.75,2048.25]       |
+|David Merinero Porres-GB              | [0,0]        | [1,5]       | [4,56]        | [47,857]         |
 |Rodrigo Grande Muñoz                 |   [0,0]      |  [0,5]      | [7.5,34.75]        |    [167.75,4023.75]    |
 |Cristian Fernández Martínez                |    [0,0]      |  [5,5]        |   [28,28]      |  [290,290] |
 |   Carlos Saiz Hernández  | [0,0] |  [0,29'75]	 |  [0,28'25] |     [863'75,2866]   |
@@ -90,8 +90,8 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |Víctor Manuel Martinez García-GA                | [1,2]        | [3,8]        | 
 |David Perez Moreno-GB                | [1,1]        | [3,7]        |    
 |Marcos Ubierna Fernández-GB                | [1,1]        | [3,6]        | 
-|  Miguel Alonso Alonso-GB              |   [0,0]      |  [10,54]      |    
-|David Merinero Porres-GB                | [0,0]        | [14,68]        |
+|  Miguel Alonso Alonso-GB              |   [1,1]      |  [1,3]      |    
+|David Merinero Porres-GB                | [1,1]        | [3,6]        |
 |Rodrigo Grande Muñoz                 | [1,1]	       | [3,4]	        |    
 |   Cristian Fernández Martínez              |    [1,2]      |   [1,2]       | 
 |  Carlos Saiz Hernández              |     [1,1]	    |  [3,4] |    

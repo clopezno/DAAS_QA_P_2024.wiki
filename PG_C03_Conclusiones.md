@@ -36,8 +36,38 @@ Aunque con este software de cálculo de métricas algunas de ellas sean incorrec
 
 ## Conclusiones intervalos de medidas y valores anómalos del grupo 4
 
+El equipo 4 seleccionó cuatro productos de software especializados en minería de datos, los cuales exhiben una considerable variabilidad en el número total de líneas de código (TLLOC) que los conforman. El software más extenso alcanza las 340282 líneas de código, mientras que el más compacto cuenta con tan solo 12985 líneas. Para abordar esta disparidad en el cálculo de los intervalos recomendados, se tomó la decisión de realizar una media ponderada de cada cuartil de las métricas. En este enfoque, se asignó mayor peso a los proyectos con una mayor cantidad de líneas de código, con el propósito de equilibrar la influencia de la variabilidad en el tamaño del código en el análisis de las métricas de calidad del software.
 
+La siguiente tabla muestra los umbrales recomendados por la herramienta SourceMeter (fila gris) y los intervalos recomendados calculados mediante la media ponderada (fila amarilla) para las métricas de calidad a nivel de paquete:
 
+![image](https://github.com/JesusGar13/DAAS_QA_P_2024/blob/main/Imagenes/IntervalosRecomendadosPaquete.png)
+
+La siguiente tabla muestra los umbrales recomendados por la herramienta SourceMeter (fila gris) y los intervalos recomendados calculados mediante la media ponderada (fila amarilla) para las métricas de calidad a nivel de clase:
+
+![image](https://github.com/JesusGar13/DAAS_QA_P_2024/blob/main/Imagenes/IntervalosRecomendaosClases.png)
+
+La siguiente tabla muestra los umbrales recomendados por la herramienta SourceMeter (fila gris) y los intervalos recomendados calculados mediante la media ponderada (fila amarilla) para las métricas de calidad a nivel de método:
+
+![image](https://github.com/JesusGar13/DAAS_QA_P_2024/blob/main/Imagenes/IntervalosRecomendadosMetodos.png)
+
+Para analizar si convergen los estadísticos Q1 y Q3 en los distintos proyectos de minería de datos que hemos seleccionado, primero se calculó el rango interquartílico (IQR) para cada métrica en cada proyecto. El IQR se obtiene restando el tercer cuartil (Q3) del primer cuartil (Q1). Luego, este IQR se dividió entre el rango de los datos para cada métrica y proyecto. Este proceso permite evaluar la dispersión relativa de los datos en relación con su amplitud total y determinar si los valores de Q1 y Q3 convergen o no en los diferentes proyectos de minería de datos seleccionados.
+
+La siguiente tabla muestra los porcentajes de convergencia de cada métrica a nivel de paquete de cada uno de los proyectos:
+
+![image](https://github.com/JesusGar13/DAAS_QA_P_2024/blob/main/Imagenes/ConvergenciaPaquete.png)
+
+La siguiente tabla muestra los porcentajes de convergencia de cada métrica a nivel de clase de cada uno de los proyectos:
+
+![image](https://github.com/JesusGar13/DAAS_QA_P_2024/blob/main/Imagenes/ConvergenciaClase.png)
+
+La siguiente tabla muestra los porcentajes de convergencia de cada métrica a nivel de método de cada uno de los proyectos:
+
+![image](https://github.com/JesusGar13/DAAS_QA_P_2024/blob/main/Imagenes/ConvergenciaMetodo.png)
+
+Si calculamos el IQR y lo dividimos entre el rango de los datos, es decir, la diferencia entre el valor máximo y el mínimo, obtenemos un porcentaje. Si este porcentaje es bajo (por debajo del 25%), indica que las medidas de Q1 y Q3 convergen.
+Al revisar nuestros datos, observamos que prácticamente ningún porcentaje calculado supera el 25%, y la mayoría son muy bajos. Esto sugiere que nuestros cuartiles tienden a converger.
+
+Con esto podemos concluir que los valores de las métricas de calidad de software pueden variar dependiendo del tipo de software que se esté analizando ya que los diferentes tipos de software tienen diferentes requisitos y características, lo que puede influir en cómo se aplican estas métricas y en los valores que se obtienen. Por todo ello, SourceMeter es una herramienta muy poderosa que ofrece análisis exhautivos y recomendaciones precisas, mejorando la calidad y mantenibilidad del código de forma eficiente.
 
 ## Conclusión de general convergencia
 

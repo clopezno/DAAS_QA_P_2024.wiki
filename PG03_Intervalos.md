@@ -38,8 +38,8 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |Víctor Manuel Martinez García-GA       | [3,18.25]        |[3,18.25]        | [1,6.25]        |[1,3]          | [0,1]        | [0,0]        |[13.75,75.5]         |
 |David Perez Moreno-GB       | [3,11]        | [3,9.5]       | [0,2]        | [1,2]         | [0,0]        | [0,0]        | [19.5,66]        |
 |Marcos Ubierna Fernández-GB       |  [3,21]       | [2,18]       | [1,5]        | [1,4]         | [0,1]        | [0,0]        | [14,96.5]        |
-| Miguel Alonso Alonso-GB               |  [2,10]       | [2,10]       |   [1,2]      |  [0,1]        |  [0,2]       |   [0,0]      |  [13,79.25]       |
-|David Merinero Porres-GB                |  [2,14]       | [3,12]       | [1,5]        | [1,2]         | [0,2]        | [0,0]        | [16,99]        |
+| Miguel Alonso Alonso-GB               |  [2,10]       | [2,10]       |   [1,2]      |  [0,1]        |  [0,2]       |   [0,0]      |  [10,54]       |
+|David Merinero Porres-GB                |  [2,14]       | [3,12]       | [1,5]        | [1,2]         | [0,2]        | [0,0]        | [14,68]        |
 |Rodrigo Grande Muñoz                  | [3,9]	        | [4,10]	       | [3,5]	        |  [1,1]	        | [0,2]	        |  [0,0]	       |[13.5,58]	         |
 | Cristian Fernández Martínez                 | [1,16]        |   [5,10]      |  [0,1]       |  [1,1]       |   [0,0]      |  [0,0]       |  [21,71]        |         |         |
 |  Carlos Saiz Hernández    |      [3,9]	   |    [4,10]	    |  [3,5]	       |   [1,1]	       |   [0,2]	      |   [0,0]	      |   [13.5,58]	      |
@@ -62,8 +62,8 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |Víctor Manuel Martinez García-GA                | [0,0]        |[2,18]         |[3,28.5]         | [13.75,75.5]        |
 |David Perez Moreno-GB                | [0,0]        | [3,8.5]        | [6,21.5]        | [19.5,66]        |
 |Marcos Ubierna Fernández-GB                | [0,0]        | [2,16]        | [4,38]        | [14,96.5]        |
-|Miguel Alonso Alonso-GB                |    [0,0]     |  [3,13]       |  [2.75,14]       |   [13,79.25]      |
-|David Merinero Porres-GB                | [0,0]        | [3,15]        | [3,27]        | [16,99]        |
+|Miguel Alonso Alonso-GB                |    [0,0]     |  [3,13]       |  [2.75,14]       |   [10,54]      |
+|David Merinero Porres-GB                | [0,0]        | [3,15]        | [3,27]        | [14,68]        |
 |Rodrigo Grande Muñoz                |[0,0]         |[4,9]         | [3,13]	        |   [26,136.5]	      |
 |  Cristian Fernández Martínez                 | [0,0]          |  [1,10]         |   [8,31]        |  [21,71]        |
 |  Carlos Saiz Hernández  |    [0,0]	     |   [4,9]	      |   [3,13]	      |   [26,136.5]	      |

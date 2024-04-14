@@ -10,8 +10,19 @@ Además de esto también vemos que el NA es 0 en todos, lo cual significaría qu
 
 Con todo esto también se nota que uno de los proyectos escogidos es más simple que el resto, con apenas 203 líneas de código. Al ser un proyecto tan simple y corto, el efecto que tiene sobre las medidas ponderadas del resto en comparativa es ínfimo, lo que significa que su análisis tiene un impacto muy pequeño en el del resto del grupo 1, ya que uno solo de los otros proyectos tiene 4331 líneas de código, 21 veces más que el primero.   
 
-  
 
+ También cabe remarcar que en el análisis realizado por el grupo 1 todas las medias ponderadas se mantienen dentro de los umbrales establecidos a excepción de NM, TLLOC y LCOM5:  
+  
+![image](https://github.com/clopezno/DAAS_QA_P_2024/assets/114730644/c5206431-3ffa-4e36-a565-ca2d4a403b65) 
+![image](https://github.com/clopezno/DAAS_QA_P_2024/assets/114730644/22c941c6-4ce6-40c1-b9a9-1da7f2e20746)
+
+Esto significa, que en general los proyectos seleccionados son correctos a excepción, de esas tres métricas, las cuales nos indican:  
+* **NM**: Las clases son demasiado complejas y hacen demasiado por si mismas, es recomendable descomponer la clase en clases más pequeñas y manejables.
+* **TLLOC**: Hay demasiadas líneas de código lógico por paquete, es recomendable refactorizar el código para que sea más modular.  
+* **LCOM5**: Hay muy poca cohesión dentro de las clases, es recomendable intentar dividirlas en clases más pequeñas y cohesionadas.  
+  
+Habiendo leído el resto del análisis, podemos justificar las dos primeras vulneraciones de los umbrales, con que los proyectos tienen demasiados pocos paquetes(La mayoría solo 1), lo que hace que sea muy fácil superar los umbrales en el análisis a nivel de paquete.
+    
 A pesar de algunas medidas anómalas y de la poca complejidad de los proyectos escogidos, se puede llegar a la conclusión de que SourceMeter es una herramienta útil para el análisis de código, que, con un buen conocimiento sobre su uso, puede llegar a suministrar información muy valiosa sobre multitud de proyectos de una manera rápida y concisa, lo que de otra forma llevaría una gran cantidad de tiempo y recursos.   
 
 ## Conclusiones intervalos de medidas y valores anómalos del grupo 2

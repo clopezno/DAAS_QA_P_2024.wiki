@@ -22,7 +22,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Celia Martínez Ortega |    [0,0]     |    [4,13.5]    |    [29.5,157.5]     |     [309.5,2188]     |
 | David Tomé Arnaiz         |    [0,0]     |    [1,3]    |     [6.25,18.75]    |   [1022,1022]       |
 | Borja Blanco Porres      |   [0,0]      | [2.5,7.5]       | [12.75,38.25]         | [512,512]         |
-|                |         |        |         |          |
+| Pablo Echavarría Íñiguez   |  [0,0]       |    [0,11]    |     [4,61]    |   [272,4256]       |
 |                |         |        |         |          |
 |                |         |        |         |          |
 
@@ -44,11 +44,12 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Cristian Fernández Martínez                 | [1,16]        |   [5,10]      |  [0,1]       |  [1,1]       |   [0,0]      |  [0,0]       |  [21,71]        |         |         |
 |  Carlos Saiz Hernández    |      [3,9]	   |    [4,10]	    |  [3,5]	       |   [1,1]	       |   [0,2]	      |   [0,0]	      |   [13.5,58]	      |
 | Sergio Martín Reizábal               |    [2, 20]     |    [2,19]    |    [1,6]     |    [1,2]      |    [0,1]     |    [0,0]     |   [11,106]      |
-|      Jesús García Ballesteros          |   [2, 11]      |     [2, 5]   |    [0,2]     |     [1,2]     |    [1,2]     |     [0,0]    |     [15,62.5]    |
+|      Jesús García Ballesteros          |   [2, 11]      |     [2, 5]   |    [0,2]     |     [1,2]     |    [1,2]     |     [0,0]    |     [15,62.5]   |
 | Javier Pampliega Garcia              | [2,21]        | [2,18]       | [1,8]        | [1,2]         | [0,4]        | [0,0]        | [12,103]        |
 | Celia Martínez Ortega |    [5,33]     |    [5,29]    | [2,8] | [1,3] | [0,2] | [0,0] | [29,153] |
 | David Tomé Arnaiz     |    [23.25, 159.25]         |    [2, 14.5]    |  [0.75,2]   |    [0.75,1]      |    [0,0]     |  [0,0]   |    [76,443.75]     |
 | Borja Blanco Porres| [1.25,13]    | [2.25,12.75] | [1,2]    | [1,1] | [0,0] | [0,0] | [8.25,66,5]  |
+| Pablo Echavarría Íñiguez | [2,15] | [3,14] | [1,4] | [1,2] | [0,2] | [0,0] | [12,59] |
         
 
 **Lorenz y Kidd** Tamaño por clases
@@ -73,7 +74,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | Celia Martínez Ortega |    [0,0]     |     [4,25]    |    [8,72]     |     [29,153]    |
 | David Tomé Arnaiz               |   [0,0]      |    [1.75,10.5]     |   [67.5,430.75]      |     [76,443.75]    |
 | Borja Blanco Porres | [0,0] | [1.25,5.5] | [2.25,40.75] | [8.25,66.5] |
-|                |         |         |         |         |
+| Pablo Echavarría Íñiguez  |    [0,0]     |     [2,26.75]    |   [3,31]      |    [12,59]     |
 |                |         |         |         |         |
 |                |         |         |         |         |
 
@@ -101,3 +102,4 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |       Celia Martínez Ortega         |    [1,2]     |    [4,8]     |
 |       David Tomé Arnaiz         |    [2,22]     |    [5,28]     |
 | Borja Blanco Porres    | [1,3] | [3,10]|
+| Pablo Echavarría Íñiguez | [1,1] | [3,6] |

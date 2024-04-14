@@ -23,7 +23,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | David Tomé Arnaiz         |    [0,0]     |    [1,3]    |     [6.25,18.75]    |   [1022,1022]       |
 | Borja Blanco Porres      |   [0,0]      | [2.5,7.5]       | [12.75,38.25]         | [512,512]         |
 | Pablo Echavarría Íñiguez   |  [0,0]       |    [0,11]    |     [4,61]    |   [272,4256]       |
-|                |         |        |         |          |
+|  Alberto Lanchares Diez       |   [0,0]      |    [0,3]     |    [0,7]     |    [1063,1063]      |
 |                |         |        |         |          |
 
 ### Métricas de clases
@@ -50,6 +50,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | David Tomé Arnaiz     |    [23.25, 159.25]         |    [2, 14.5]    |  [0.75,2]   |    [0.75,1]      |    [0,0]     |  [0,0]   |    [76,443.75]     |
 | Borja Blanco Porres| [1.25,13]    | [2.25,12.75] | [1,2]    | [1,1] | [0,0] | [0,0] | [8.25,66,5]  |
 | Pablo Echavarría Íñiguez | [2,15] | [3,14] | [1,4] | [1,2] | [0,2] | [0,0] | [12,59] |
+| Alberto Lanchares Diez | [1,10.25] | [3,13.75] | [1,2.25] | [0,1] | [0,3] | [0,0.5] | [6.75,41] |
         
 
 **Lorenz y Kidd** Tamaño por clases
@@ -75,7 +76,7 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 | David Tomé Arnaiz               |   [0,0]      |    [1.75,10.5]     |   [67.5,430.75]      |     [76,443.75]    |
 | Borja Blanco Porres | [0,0] | [1.25,5.5] | [2.25,40.75] | [8.25,66.5] |
 | Pablo Echavarría Íñiguez  |    [0,0]     |     [2,26.75]    |   [3,31]      |    [12,59]     |
-|                |         |         |         |         |
+| Alberto Lanchares Diez   |    [0,0]     |    [27.75,36.25]  |    [2.75,18.75]     |     [6.75,41]     |
 |                |         |         |         |         |
 
 
@@ -103,3 +104,4 @@ En este [vídeo](https://youtu.be/ZDrXkTPZ4-s) te enseña el procedimiento de me
 |       David Tomé Arnaiz         |    [2,22]     |    [5,28]     |
 | Borja Blanco Porres    | [1,3] | [3,10]|
 | Pablo Echavarría Íñiguez | [1,1] | [3,6] |
+| Alberto Lanchares Diez | [1,1] | [3,4] |

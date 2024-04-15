@@ -87,6 +87,7 @@ A continuación analizaremos los resultados de las métricas de paquete, de clas
 
 En cuanto a las métricas de clase.
 ![image](https://github.com/clopezno/DAAS_QA_P_2024/assets/118168519/5b35e52a-2a26-4dab-ba58-3124293a73f8)
+
 David muestra valores extremadamente altos en WMC y TLLOC, lo que indica una complejidad significativa y un gran volumen de código, respectivamente. Esto podría sugerir que algunas clases son particularmente complejas o grandes, lo cual podría ser un indicador de código difícil de mantener o entender.
 Borja y Alberto presentan valores más bajos en la mayoría de las métricas, lo que sugiere clases más simples o con menos responsabilidades. Esto podría interpretarse como una señal de un diseño más modular o limpio.
 Pablo tiene valores moderados en comparación con los otros, lo que indica un equilibrio en el uso de la herencia (DIT) y una diversidad en la funcionalidad de las clases (NM).
@@ -95,6 +96,7 @@ Datos anómalos que podemos observar, los valores extremadamente altos en WMC y 
 
 En cuanto a las métricas de paquetes.
 ![image](https://github.com/clopezno/DAAS_QA_P_2024/assets/118168519/6f60fca6-bed0-4cff-ab82-c77154869bdd)
+
 David no tiene atributos en sus paquetes, con un rango de 1 a 3 clases y un número de métodos que varía de 6,25 a 18,75. El total de líneas de código lógico es constante en 1022, lo que indica que el tamaño del código no varía entre los cuartiles.
 Borja, similar a David, no tiene atributos en sus paquetes, pero tiene un rango más amplio de clases (2,5 a 7,5) y un número de métodos que varía de 12,75 a 38,25. El total de líneas de código lógico es constante en 512.
 Pablo, tampoco tiene atributos ni clases en el primer cuartil, pero en el tercer cuartil tiene hasta 11 clases, con un número de métodos que varía de 4 a 61. El total de líneas de código lógico varía significativamente de 272 a 4256, lo que indica una gran variabilidad en el tamaño del código.
@@ -105,6 +107,7 @@ variabilidad significativa en TLLOC (272 a 4256), lo que es anómalo en comparac
 
 En cuanto a las métricas de métodos.
 ![image](https://github.com/clopezno/DAAS_QA_P_2024/assets/118168519/35c23804-9fda-4353-b1ed-7952afe14fd0)
+
 David, muestra una variabilidad significativa en McCC (2 a 22) y en TLLOC (5 a 28), lo que indica que algunos métodos son mucho más complejos y largos que otros.
 Borja, presenta una menor variabilidad en McCC (1 a 3) y TLLOC (3 a 10), sugiriendo métodos generalmente más simples y cortos.
 Pablo y Alberto, ambos tienen valores bajos y menos variabilidad en McCC (1 a 1) y TLLOC (Pablo: 3 a 6, Alberto: 3 a 4), lo que indica métodos muy simples y de tamaño reducido.

@@ -93,7 +93,7 @@ C6: Otras consultas aplicadas para la detección.
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
 | Tradition Breaker           |Clase           |[Move](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)             |287-294          |N/A                        |InCode                    |
-|            |           |             |          |                         |                    |
+|Inappropriate Intimacy|Clase|com.chess.engine.bitboards.bitboard.java|[Clase entera](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java)|LCOM|SourceMeter, Inspección manual|
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -104,7 +104,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
+|Message Chains|Clase|com.chess.engine.classic.board.boardUtils|[93-122](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/BoardUtils.java)|N/A|          PMD          |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |

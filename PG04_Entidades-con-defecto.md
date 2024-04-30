@@ -35,6 +35,8 @@ C6: Otras consultas aplicadas para la detección.
 | Long Class           | clase          | Move.java            | [1-580](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)        | PMD, CheckCode                        | Consideramos una clase superior a 300 lineas una clase de excesiva longitud.                   |
 | Long Parameter List           | clase          | BitBoardV2.java            | [44](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoardV2.java)         |   PMD, CheckCode                      |  Esta variable tiene demasiadas variables pasadas por parametro.                  |
 | exceso de comentarios | clase | [com.chess.engine.bitboards.chessBitSet.java](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/ChessBitSet.java) | line 4-38 | Visto en codigo | PMD |
+|     Large Class       |   Clase        |  [com.chess.pgn.PGNUtilities.java](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/pgn/PGNUtilities.java)           | line 1-298         |  Visto en código                       |     PMD               |
+|  Long Method          |   Clase        |  [com.chess.engine.bitboards.Bitboard.java](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java)           | line 211-341         |    Visto en código                     |  PMD                  |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 

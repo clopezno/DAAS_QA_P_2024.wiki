@@ -1,7 +1,14 @@
 ## Conclusiones aplicaciones de identificación de defectos del grupo 1
 
-Analizar la experiencia de identificación de defectos mediante herammientas y la necesidad de revisiones humanas por expertos para evitar falsos negativos.  
+Para la realización de esta práctica hemos utilizado las herramientas PMD e Incode. Ambas herramientas están pensadas para detectar defectos y anomalías en el código.
 
+Por un lado esta Incode, que proporciona resultados más generales y específicos según los paradigmas de programación, siendo especialmente útil para analizar la estructura de los paquetes y los errores asociados.
+
+Por otro lado, PMD es una herramienta más robusta, ya que abarca una gama más amplia de tipos de defectos durante el análisis del proyecto.
+
+Es importante señalar que, si bien PMD ofrece una cobertura más amplia, aún requiere de la evaluación del usuario para determinar la relevancia y gravedad de los defectos identificados. Un ejemplo de esto es la presencia de clases completamente comentadas, como en el caso de la clase "RookStructureAnalyzer" del proyecto Black-Widow-chess, que ninguna de las herramientas ha sido capaz de identificar como un defecto.
+
+Por lo tanto, aunque estas herramientas son valiosas para identificar y señalar posibles áreas problemáticas en el código, es esencial complementar su uso con una revisión manual por parte del desarrollador para garantizar la integridad y calidad del software.
 ## Conclusiones aplicaciones de identificación de defectos del grupo 2
 
 Analizar la experiencia de identificación de defectos mediante herammientas y la necesidad de revisiones humanas por expertos para evitar falsos negativos.  

@@ -19,8 +19,7 @@ Analizar la experiencia de identificación de defectos mediante herammientas y l
 
 ## Conclusiones aplicaciones de identificación de defectos del grupo 4
 
-Analizar la experiencia de identificación de defectos mediante herammientas y la necesidad de revisiones humanas por expertos para evitar falsos negativos.  
-
+El uso de herramientas como PMD e InCode para el análisis de datos nos permitió obtener una idea más clara de los diferentes tipos de errores que podrían ocurrir en el código. De este modo, pudimos diferenciar los errores de lógica y sintaxis de las demás anomalías que podrían comprometer la integridad y eficiencia de nuestro programa. Se destaca que, a pesar de que dichas herramientas nos facilitan la identificación de ciertos errores de forma automatizada, algunos pueden quedar fuera de su ámbito de identificación, en ese caso nos dimos cuenta de que una revisión manual del código puede ayudar a obtener este error.
 
 
 

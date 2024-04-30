@@ -104,7 +104,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|Message Chains|Clase|com.chess.engine.classic.board.boardUtils|[93-122](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/BoardUtils.java)|N/A|          PMD          |
+|Message Chains|Clase|com.chess.engine.classic.board.boardUtils|[93-122](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/BoardUtils.java)|CBO, RPC|          PMD          |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |

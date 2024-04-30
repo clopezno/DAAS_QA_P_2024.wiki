@@ -12,8 +12,8 @@ C6: Otras consultas aplicadas para la detección.
 ### Paquetes con defectos
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
-|            |           |             |          |                         |                    |
+    Internal duplication  |     subsistema      |   tests\com\chess\tests          |   [57-737](https://github.com/amir650/BlackWidow-Chess/tree/master/tests/com/chess/tests)              | N/A   |Incode    |
+|   External duplication        |  subsistema         |   tests\com\chess\tests          |     [646](https://github.com/amir650/BlackWidow-Chess/tree/master/tests/com/chess/tests)     |      N/A      |       Incode                             |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -27,7 +27,10 @@ C6: Otras consultas aplicadas para la detección.
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
 |      Comments      |    Métodos       |       [calculateBishopLegals](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java )      |     986 -1066     |     N/A| PMD                   |
-|            |           |             |          |                         |                    |
+|     long code length       |     Clase      |        src\com\chess\engine\bitboards |     [8-…]( https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java)    |             N/A          |       Incode , PMD              |
+|  long parameter list          |      Clase |    src\com\chess\engine\classic\board |   [427-435]( https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)       | NP  |          incode                | 
+|  long parameter list          | Clase          |       src\com\chess\engine\classic\board |    [459-467](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)     |  NP    |       incode                 | 
+|  long parameter list          |      Clase     |    src\com\chess\engine\classic\board        |   [364-374](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)     | NP |            incode                  | 
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -38,7 +41,7 @@ C6: Otras consultas aplicadas para la detección.
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
 |God Class|Clase|[PGNUtilities](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/pgn/PGNUtilities.java)             | Conjunto completo de la clase          |WMC ATFD TCC                  |PMD
-|            |           |             |          |                         |                    |
+| Speculative Generality | Clase       |  src.com.chess.engine.classic.player.ai.RookStructureAnalyzer.java         | [Toda la clase](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/player/ai/RookStructureAnalyzer.java)        |   SIX, DIT   |     Inspección manual                 |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -51,7 +54,9 @@ C6: Otras consultas aplicadas para la detección.
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
 | Duplicated Code| Método | [Piece](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java)| 590 - 837|VG LC | InCode y PMD                   |                     |
-|            |           |             |          |                         |                    |
+| Duplicated Code (1) |  Clase | src.com.chess.engine.classic.pieces.Bishop.java   | [40 - 83](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/pieces/Bishop.java)         |          VG, LC              |    PMD, Incode                 |
+| Duplicated Code (1) |  Clase | src.com.chess.engine.classic.pieces.Queen.java    | [39 - 82](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/pieces/Queen.java)         |      VG, LC                   |        PMD, Incode             |
+| Duplicated Code (1) |  Clase | src.com.chess.engine.classic.pieces.Rook.java     | [37 - 80](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/pieces/Rook.java)         |       VG, LC                 |        PMD, Incode              |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -77,7 +82,7 @@ C6: Otras consultas aplicadas para la detección.
 |------------|-----------|-------------|----------|-------------------------|--------------------|
 |  Data Class          | Clase          |      [Row](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/gui/GameHistoryPanel.java)       | 76 - 100         | WMC LCOM NOA                    |PMD                    |
 |Data Clump            | Método          |[Move](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)             |427-435          |NP                         |InCode                    |
-|            |           |             |          |                         |                    |
+| Data Class | Clase   |  src.com.chess.engine.classic.board.MoveTransition.java | [5](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/MoveTransition.java) | WMC, LCOM, NOA  | PMD, Incode |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |

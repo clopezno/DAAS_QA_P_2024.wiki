@@ -31,7 +31,9 @@ C6: Otras consultas aplicadas para la detección.
 |  long parameter list          |      Clase |    src\com\chess\engine\classic\board |   [427-435]( https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)       | NP  |          incode                | 
 |  long parameter list          | Clase          |       src\com\chess\engine\classic\board |    [459-467](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)     |  NP    |       incode                 | 
 |  long parameter list          |      Clase     |    src\com\chess\engine\classic\board        |   [364-374](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)     | NP |            incode                  | 
-|            |           |             |          |                         |                    |
+| Comments           | clase          | Move.java, execute()            | [394](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)         | PMD, CheckCode                        | Se puede ver el comentario explicando de más.                   |
+| Long Class           | clase          | Move.java            | [1-580](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)        | PMD, CheckCode                        | Consideramos una clase superior a 300 lineas una clase de excesiva longitud.                   |
+| Long Parameter List           | clase          | BitBoardV2.java            | [44](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoardV2.java)         |   PMD, CheckCode                      |  Esta variable tiene demasiadas variables pasadas por parametro.                  |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -42,7 +44,7 @@ C6: Otras consultas aplicadas para la detección.
 |------------|-----------|-------------|----------|-------------------------|--------------------|
 |God Class|Clase|[PGNUtilities](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/pgn/PGNUtilities.java)             | Conjunto completo de la clase          |WMC ATFD TCC                  |PMD
 | Speculative Generality | Clase       |  src.com.chess.engine.classic.player.ai.RookStructureAnalyzer.java         | [Toda la clase](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/player/ai/RookStructureAnalyzer.java)        |   SIX, DIT   |     Inspección manual                 |
-|            |           |             |          |                         |                    |
+| Dead Code           | clase          | AlphaBetaWithMoveOrdering.java             | [116-117](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/player/ai/AlphaBetaWithMoveOrdering.java)         | PMD, CheckCode                        | Estas lineas de codigo no se utilizan.                   |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -68,7 +70,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|         |          |             |          |                        |                    |
+| Switch Statement           | clase          | ChessBitSet.java, shift()            | [43-66](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/ChessBitSet.java)         | PMD, CheckCode                        | Podemos ver que se reitera el uso de if-else.                   |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -83,7 +85,10 @@ C6: Otras consultas aplicadas para la detección.
 |  Data Class          | Clase          |      [Row](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/gui/GameHistoryPanel.java)       | 76 - 100         | WMC LCOM NOA                    |PMD                    |
 |Data Clump            | Método          |[Move](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)             |427-435          |NP                         |InCode                    |
 | Data Class | Clase   |  src.com.chess.engine.classic.board.MoveTransition.java | [5](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/MoveTransition.java) | WMC, LCOM, NOA  | PMD, Incode |
-|            |           |             |          |                         |                    |
+| Primitive Obsession           | clase          | Move.java            | [1-580](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)        | PMD, CheckCode                        | Podemos ver que esta clase esta creada para un tipo determinado, y este tipo se usara en otras variables como por ejemplo en [79](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/player/ai/AlphaBetaWithMoveOrdering.java)                  |
+| Data Clump           | clase          | AlphaBetaWithMoveOrdering.java, execute()            | [94-95](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/player/ai/AlphaBetaWithMoveOrdering.java)        | PMD, CheckCode                        | Podemos ver que los datos de ambas lineas son los mismos pero para calcular diferentes cosas.                   |
+| Temporary Field           | clase          | AlphaBetaWithMoveOrdering.java, execute()            |  [79](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/player/ai/AlphaBetaWithMoveOrdering.java)        | PMD, CheckCode                        |  En esta linea podemos ver que esta variable es utilizada unicamente para actualizar la instancia y solo sera en determinadas ocasiones y solo esta parte de la instancia.                  |
+| Data Class           | clase          | BitBoard.java, initializeLeftDiagonals()            | [343 - 473](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java)         | PMD, CheckCode                        | Podemos ver que este metodo siempre usa el metodo set().                   |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 
@@ -105,7 +110,8 @@ C6: Otras consultas aplicadas para la detección.
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
 |Message Chains|Clase|com.chess.engine.classic.board.boardUtils|[93-122](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/BoardUtils.java)|CBO, RPC|          PMD          |
-|            |           |             |          |                         |                    |
+| Feature Envy           | clase          | Board.java            | [1-201](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Board.java)        | PMD, CheckCode                        | En todo el codigo de esta clase se estan usando reiteradamente las funciones de otras clases.                   |
+|  Message Chains          |   clase          | Board.java, Board()             | [34](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Board.java)         |  PMD, CheckCode                       |   En esta linea podemos ver que se aplica la ley de demeter, asociado a este defecto.                  |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -116,7 +122,7 @@ C6: Otras consultas aplicadas para la detección.
 
 |     C1     |     C2    |     C3      |    C4    |          C5             |     C6             |
 |------------|-----------|-------------|----------|-------------------------|--------------------|
-|            |           |             |          |                         |                    |
+|   Change Divergent          | clase           |  BitBoard.java, BitBoard()            | [111-112](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Board.java)            |   PMD, CheckCode                      | Se cambian todo el rato el estado de las variables, instanciando nuevos valores. No solo es en estas dos lineas sino en muchas mas.                   |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |

@@ -59,7 +59,7 @@ C6: Otras consultas aplicadas para la detección.
 | Duplicated Code (1) |  Clase | src.com.chess.engine.classic.pieces.Bishop.java   | [40 - 83](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/pieces/Bishop.java)         |          VG, LC              |    PMD, Incode                 |
 | Duplicated Code (1) |  Clase | src.com.chess.engine.classic.pieces.Queen.java    | [39 - 82](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/pieces/Queen.java)         |      VG, LC                   |        PMD, Incode             |
 | Duplicated Code (1) |  Clase | src.com.chess.engine.classic.pieces.Rook.java     | [37 - 80](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/pieces/Rook.java)         |       VG, LC                 |        PMD, Incode              |
-|            |           |             |          |                         |                    |
+|      Duplicated Code      |     Método      |     [/src/com/chess/engine/bitboards/BitBoard.java](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/BitBoard.java#L1138)       |   1077-1165       |     VG, LC                    |            PMD        |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |

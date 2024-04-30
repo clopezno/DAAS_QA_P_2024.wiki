@@ -31,7 +31,7 @@ C6: Otras consultas aplicadas para la detección.
 |  long parameter list          |      Clase |    src\com\chess\engine\classic\board |   [427-435]( https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)       | NP  |          incode                | 
 |  long parameter list          | Clase          |       src\com\chess\engine\classic\board |    [459-467](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)     |  NP    |       incode                 | 
 |  long parameter list          |      Clase     |    src\com\chess\engine\classic\board        |   [364-374](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)     | NP |            incode                  | 
-|            |           |             |          |                         |                    |
+| exceso de comentarios | clase | [com.chess.engine.bitboards.chessBitSet.java](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/bitboards/ChessBitSet.java) | line 4-38 | Visto en codigo | PMD |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
@@ -83,7 +83,7 @@ C6: Otras consultas aplicadas para la detección.
 |  Data Class          | Clase          |      [Row](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/gui/GameHistoryPanel.java)       | 76 - 100         | WMC LCOM NOA                    |PMD                    |
 |Data Clump            | Método          |[Move](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/Move.java)             |427-435          |NP                         |InCode                    |
 | Data Class | Clase   |  src.com.chess.engine.classic.board.MoveTransition.java | [5](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/MoveTransition.java) | WMC, LCOM, NOA  | PMD, Incode |
-|            |           |             |          |                         |                    |
+| dataclass | clase | [com.chess.engine.classic.board.MoveTransition](https://github.com/amir650/BlackWidow-Chess/blob/master/src/com/chess/engine/classic/board/MoveTransition.java) | line 5 | WMC, LCOM y NOA | PMD |
 |            |           |             |          |                         |                    |
 |            |           |             |          |                         |                    |
 

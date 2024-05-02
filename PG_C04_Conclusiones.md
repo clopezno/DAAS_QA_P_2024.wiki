@@ -25,7 +25,7 @@ Es fundamental realizar una evaluación completa que integre análisis automatiz
 
 El uso de herramientas como PMD e InCode para el análisis de datos nos permitió obtener una idea más clara de los diferentes tipos de errores que podrían ocurrir en el código. De este modo, pudimos diferenciar los errores de lógica y sintaxis de las demás anomalías que podrían comprometer la integridad y eficiencia de nuestro programa. Se destaca que, a pesar de que dichas herramientas nos facilitan la identificación de ciertos errores de forma automatizada, algunos pueden quedar fuera de su ámbito de identificación, en ese caso nos dimos cuenta de que una revisión manual del código puede ayudar a obtener este error.
 
-##Conclusiones: Aplicaciones de Identificación de Defectos del Grupo 5
+## Conclusiones: Aplicaciones de Identificación de Defectos del Grupo 5
 
 En el desarrollo de nuestra práctica, el uso de herramientas como PMD e Incode ha sido esencial para la identificación y análisis de defectos en el código. Incode se ha destacado por su capacidad para proporcionar resultados detallados que son particularmente útiles para analizar la estructura de los paquetes y errores asociados según diferentes paradigmas de programación. Esto ha facilitado una visión general y específica de los problemas encontrados.
 
